@@ -1,0 +1,24 @@
+<div align="center">
+
+# 📱 AMAKSH — Public App Releases
+
+**Official Signed Android APK Downloads & Release Notes**
+
+> All application source code remains private. This repository hosts only public release notes, icons, and signed production `.apk` binaries via GitHub Releases.
+
+</div>
+
+---
+
+## 🚀 Available Apps
+
+| App | Version | Category | Download APK | Details |
+| :--- | :--- | :--- | :--- | :--- |
+| **🎧 Love Muse** | `v1.1.0` | Offline Music Player & URL Studio | **[Download APK (67 MB)](https://github.com/amanawsm/amaksh-releases/releases/download/lovemuse-v1.1.0/LoveMuse-v1.1.0-release.apk)** | [LoveMuse/README.md](LoveMuse/README.md) |
+| **💰 MoneyBook** | `v1.0.0` | Encrypted Ledger & Party Khata | **[Download APK (40 MB)](https://github.com/amanawsm/amaksh-releases/releases/download/moneybook-v1.0.0/MoneyBook-v1.0.0-release.apk)** | [MoneyBook/README.md](MoneyBook/README.md) |
+
+---
+
+## 🌐 Website
+
+Visit **[amaksh.com](https://amaksh.com)** for interactive previews, feature breakdowns, and more products.
