@@ -14,6 +14,7 @@
 
 | App | Version | Category | Download APK | Details |
 | :--- | :--- | :--- | :--- | :--- |
+| **📄 DocMuse** | `v1.0.0` | Offline Document Scanner, GPS Camera & PDF Studio | **[Download APK (58 MB)](https://github.com/amanawsm/amaksh-releases/releases/download/docmuse-v1.0.0/DocMuse-v1.0.0-release.apk)** | [DocMuse/README.md](DocMuse/README.md) |
 | **🎧 Love Muse** | `v1.1.0` | Offline Music Player & URL Studio | **[Download APK (67 MB)](https://github.com/amanawsm/amaksh-releases/releases/download/lovemuse-v1.1.0/LoveMuse-v1.1.0-release.apk)** | [LoveMuse/README.md](LoveMuse/README.md) |
 | **💰 MoneyBook** | `v1.0.0` | Encrypted Ledger & Party Khata | **[Download APK (40 MB)](https://github.com/amanawsm/amaksh-releases/releases/download/moneybook-v1.0.0/MoneyBook-v1.0.0-release.apk)** | [MoneyBook/README.md](MoneyBook/README.md) |
 
