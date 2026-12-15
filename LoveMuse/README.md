@@ -8,8 +8,8 @@
 
 > **No Sign-In. No Ads. No Bloat. Just Pure, Balanced Sound.**
 
-[![Download Android APK](https://img.shields.io/badge/Download_APK-v1.1.0_(67_MB)-F5B731?style=for-the-badge&logo=android&logoColor=1A1B22)](https://github.com/amanawsm/amaksh-releases/releases/download/lovemuse-v1.1.0/LoveMuse-v1.1.0-release.apk)
-[![Platform](https://img.shields.io/badge/Platform-Android_7.0%2B-34D399?style=for-the-badge&logo=android&logoColor=white)](https://github.com/amanawsm/amaksh-releases/releases/tag/lovemuse-v1.1.0)
+[![Download Android APK](https://img.shields.io/badge/Download_APK-v1.1.2_(57_MB)-F5B731?style=for-the-badge&logo=android&logoColor=1A1B22)](https://github.com/amanawsm/amaksh-releases/releases/download/lovemuse-v1.1.2/LoveMuse-Pro-v1.1.2-release.apk)
+[![Platform](https://img.shields.io/badge/Platform-Android_7.0%2B-34D399?style=for-the-badge&logo=android&logoColor=white)](https://github.com/amanawsm/amaksh-releases/releases/tag/lovemuse-v1.1.2)
 [![Account](https://img.shields.io/badge/Sign_In-None_Required-38BDF8?style=for-the-badge)](https://amaksh.com/lovemuse.html)
 
 </div>
@@ -18,8 +18,8 @@
 
 ## 📲 Download & Install on Android
 
-> 👉 **[Download LoveMuse v1.1.0 Release APK (67 MB)](https://github.com/amanawsm/amaksh-releases/releases/download/lovemuse-v1.1.0/LoveMuse-v1.1.0-release.apk)**  
-> *(Release page: [`lovemuse-v1.1.0`](https://github.com/amanawsm/amaksh-releases/releases/tag/lovemuse-v1.1.0))*
+> 👉 **[Download LoveMuse v1.1.2 Release APK (57 MB)](https://github.com/amanawsm/amaksh-releases/releases/download/lovemuse-v1.1.2/LoveMuse-Pro-v1.1.2-release.apk)**  
+> *(Release page: [`lovemuse-v1.1.2`](https://github.com/amanawsm/amaksh-releases/releases/tag/lovemuse-v1.1.2))*
 
 1. Tap the **Download APK** button above on your Android phone.
 2. Open the downloaded `.apk` file (if prompted, allow **Install unknown apps** for your browser or file manager).
