@@ -8,8 +8,8 @@
 
 > **Offline-First. AES-256 Encrypted. Zero Server Lock-In. Pure, Private Ledger.**
 
-[![Download Android APK](https://img.shields.io/badge/Download_APK-v1.0.0_(40_MB)-F5B731?style=for-the-badge&logo=android&logoColor=14151C)](https://github.com/amanawsm/amaksh-releases/releases/download/moneybook-v1.0.0/MoneyBook-v1.0.0-release.apk)
-[![Platform](https://img.shields.io/badge/Platform-Android_7.0%2B-34D399?style=for-the-badge&logo=android&logoColor=white)](https://github.com/amanawsm/amaksh-releases/releases/tag/moneybook-v1.0.0)
+[![Download Android APK](https://img.shields.io/badge/Download_APK-v1.0.0_(40_MB)-F5B731?style=for-the-badge&logo=android&logoColor=14151C)](https://github.com/amakshofficial/amaksh-releases/releases/download/moneybook-v1.0.0/MoneyBook-v1.0.0-release.apk)
+[![Platform](https://img.shields.io/badge/Platform-Android_7.0%2B-34D399?style=for-the-badge&logo=android&logoColor=white)](https://github.com/amakshofficial/amaksh-releases/releases/tag/moneybook-v1.0.0)
 [![Encryption](https://img.shields.io/badge/Security-SQLCipher_AES--256-38BDF8?style=for-the-badge)](https://amaksh.com/moneybook.html)
 
 </div>
@@ -18,8 +18,8 @@
 
 ## 📲 Download & Install on Android
 
-> 👉 **[Download MoneyBook v1.0.0 Release APK (40 MB)](https://github.com/amanawsm/amaksh-releases/releases/download/moneybook-v1.0.0/MoneyBook-v1.0.0-release.apk)**  
-> *(Release page: [`moneybook-v1.0.0`](https://github.com/amanawsm/amaksh-releases/releases/tag/moneybook-v1.0.0))*
+> 👉 **[Download MoneyBook v1.0.0 Release APK (40 MB)](https://github.com/amakshofficial/amaksh-releases/releases/download/moneybook-v1.0.0/MoneyBook-v1.0.0-release.apk)**  
+> *(Release page: [`moneybook-v1.0.0`](https://github.com/amakshofficial/amaksh-releases/releases/tag/moneybook-v1.0.0))*
 
 1. Tap the **Download APK** button above on your Android device.
 2. Open the downloaded `.apk` file (if prompted, allow **Install unknown apps** for your browser or file manager).

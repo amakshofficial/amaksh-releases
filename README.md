@@ -6,8 +6,8 @@
 
 **Official signed Android APKs and release notes for every AMAKSH app. No ads, and no account needed to install.**
 
-[![Latest release](https://img.shields.io/github/v/release/amanawsm/amaksh-releases?label=Latest&color=F5B731&style=for-the-badge)](https://github.com/amanawsm/amaksh-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/amanawsm/amaksh-releases/total?label=Downloads&color=5c6ef5&style=for-the-badge)](https://github.com/amanawsm/amaksh-releases/releases)
+[![Latest release](https://img.shields.io/github/v/release/amakshofficial/amaksh-releases?label=Latest&color=F5B731&style=for-the-badge)](https://github.com/amakshofficial/amaksh-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/amakshofficial/amaksh-releases/total?label=Downloads&color=5c6ef5&style=for-the-badge)](https://github.com/amakshofficial/amaksh-releases/releases)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B-34D399?style=for-the-badge&logo=android&logoColor=white)](#-install-in-30-seconds)
 [![Website](https://img.shields.io/badge/amaksh.com-Visit-0a0f1e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amaksh.com)
 
@@ -26,7 +26,7 @@
       <h3>🎧 Love Muse Pro</h3>
       <sub><code>v1.1.2</code> · 57 MB · Dec 15, 2026</sub>
       <p>Offline music and universal video player. Dolby Atmos + 5-band EQ, five live waveforms, URL audio saver, LibVLC codecs, subtitles and Picture-in-Picture.</p>
-      <a href="https://github.com/amanawsm/amaksh-releases/releases/download/lovemuse-v1.1.2/LoveMuse-Pro-v1.1.2-release.apk"><img src="https://img.shields.io/badge/Download_APK-v1.1.2-F5B731?style=for-the-badge&logo=android&logoColor=14151C" alt="Download Love Muse Pro APK"/></a>
+      <a href="https://github.com/amakshofficial/amaksh-releases/releases/download/lovemuse-v1.1.2/LoveMuse-Pro-v1.1.2-release.apk"><img src="https://img.shields.io/badge/Download_APK-v1.1.2-F5B731?style=for-the-badge&logo=android&logoColor=14151C" alt="Download Love Muse Pro APK"/></a>
       <br/><sub><a href="LoveMuse/README.md">Release notes</a> · <a href="https://amaksh.com/lovemuse.html">Website</a></sub>
     </td>
     <td width="33%" align="center" valign="top">
@@ -34,7 +34,7 @@
       <h3>📄 DocMuse</h3>
       <sub><code>v1.0.0</code> · 58 MB · Dec 8, 2026</sub>
       <p>Offline document scanner with Retinex shadow removal and 7 filters, GPS Map Camera, local folder vault and 16+ PDF and QR tools. No watermarks.</p>
-      <a href="https://github.com/amanawsm/amaksh-releases/releases/download/docmuse-v1.0.0/DocMuse-v1.0.0-release.apk"><img src="https://img.shields.io/badge/Download_APK-v1.0.0-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="Download DocMuse APK"/></a>
+      <a href="https://github.com/amakshofficial/amaksh-releases/releases/download/docmuse-v1.0.0/DocMuse-v1.0.0-release.apk"><img src="https://img.shields.io/badge/Download_APK-v1.0.0-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="Download DocMuse APK"/></a>
       <br/><sub><a href="DocMuse/README.md">Release notes</a> · <a href="https://amaksh.com/docmuse.html">Website</a></sub>
     </td>
     <td width="33%" align="center" valign="top">
@@ -42,13 +42,13 @@
       <h3>💰 MoneyBook</h3>
       <sub><code>v1.0.0</code> · 40 MB · Dec 3, 2026</sub>
       <p>Private ledger and party khata on SQLCipher AES-256 encryption. Exact currency math, biometric lock, loans, and Drive / OneDrive backups.</p>
-      <a href="https://github.com/amanawsm/amaksh-releases/releases/download/moneybook-v1.0.0/MoneyBook-v1.0.0-release.apk"><img src="https://img.shields.io/badge/Download_APK-v1.0.0-34D399?style=for-the-badge&logo=android&logoColor=14151C" alt="Download MoneyBook APK"/></a>
+      <a href="https://github.com/amakshofficial/amaksh-releases/releases/download/moneybook-v1.0.0/MoneyBook-v1.0.0-release.apk"><img src="https://img.shields.io/badge/Download_APK-v1.0.0-34D399?style=for-the-badge&logo=android&logoColor=14151C" alt="Download MoneyBook APK"/></a>
       <br/><sub><a href="MoneyBook/README.md">Release notes</a> · <a href="https://amaksh.com/moneybook.html">Website</a></sub>
     </td>
   </tr>
 </table>
 
-Older versions are on the [Releases page](https://github.com/amanawsm/amaksh-releases/releases).
+Older versions are on the [Releases page](https://github.com/amakshofficial/amaksh-releases/releases).
 
 ---
 
@@ -67,7 +67,7 @@ Older versions are on the [Releases page](https://github.com/amanawsm/amaksh-rel
 | Check | Details |
 | :--- | :--- |
 | **Signed releases** | Every APK is signed with the AMAKSH release key. Android refuses to update an app from an APK signed by anyone else. |
-| **One official source** | Download only from this repo's [Releases](https://github.com/amanawsm/amaksh-releases/releases) or [amaksh.com](https://amaksh.com). We can't vouch for copies hosted anywhere else. |
+| **One official source** | Download only from this repo's [Releases](https://github.com/amakshofficial/amaksh-releases/releases) or [amaksh.com](https://amaksh.com). We can't vouch for copies hosted anywhere else. |
 | **No ads** | None of the apps show ads. |
 | **Privacy policies** | [Love Muse](https://amaksh.com/lovemuse-privacy.html) · [DocMuse](https://amaksh.com/docmuse-privacy.html) · [Website](https://amaksh.com/privacy.html) |
 | **Source code** | The app source is private. This repo holds only release notes, icons and the signed APKs. |
@@ -108,7 +108,7 @@ First public release. See the [MoneyBook notes](MoneyBook/README.md).
 
 ## 💬 Feedback and support
 
-- Found a bug or have an idea? [Open an issue](https://github.com/amanawsm/amaksh-releases/issues).
+- Found a bug or have an idea? [Open an issue](https://github.com/amakshofficial/amaksh-releases/issues).
 - Email: [amakshofficial@gmail.com](mailto:amakshofficial@gmail.com)
 - Want early Google Play builds? Join the testers from the [Love Muse](https://amaksh.com/lovemuse.html#play-testing) or [DocMuse](https://amaksh.com/docmuse.html#play-testing) page.
 

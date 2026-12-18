@@ -9,5 +9,5 @@
 
 ## Download
 
-- **[Download DocMuse-v1.0.0-release.apk](https://github.com/amanawsm/amaksh-releases/releases/download/docmuse-v1.0.0/DocMuse-v1.0.0-release.apk)**
+- **[Download DocMuse-v1.0.0-release.apk](https://github.com/amakshofficial/amaksh-releases/releases/download/docmuse-v1.0.0/DocMuse-v1.0.0-release.apk)**
 - Promo Page: **[amaksh.com/docmuse](https://amaksh.com/docmuse.html)**
