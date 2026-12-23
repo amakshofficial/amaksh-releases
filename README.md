@@ -50,9 +50,10 @@
     <td width="33%" align="center" valign="top">
       <img src="Medilo/icon.png" alt="Medilo icon" width="88"/>
       <h3>🩺 Medilo</h3>
-      <sub><code>v0.2.0</code> · Windows + Android · Dec 23, 2026</sub>
+      <sub><code>v0.2.0</code> · Windows, Mac, Android · Dec 23, 2026</sub>
       <p>Clinic OPD, waiting-room token TV, prescriptions and pathology lab reports. Works offline on the clinic computer; phones join over Wi-Fi.</p>
       <a href="https://github.com/amakshofficial/amaksh-releases/releases/download/medilo-v0.2.0/Medilo-v0.2.0-windows-x64.exe"><img src="https://img.shields.io/badge/Download-Windows-4f46e5?style=for-the-badge&logo=windows&logoColor=white" alt="Download Medilo for Windows"/></a>
+      <a href="https://github.com/amakshofficial/amaksh-releases/releases/download/medilo-v0.2.0/Medilo-v0.2.0-macos.dmg"><img src="https://img.shields.io/badge/Download-Mac-111827?style=for-the-badge&logo=apple&logoColor=white" alt="Download Medilo for Mac"/></a>
       <a href="https://github.com/amakshofficial/amaksh-releases/releases/download/medilo-v0.2.0/Medilo-v0.2.0-android.apk"><img src="https://img.shields.io/badge/Download_APK-v0.2.0-0d9488?style=for-the-badge&logo=android&logoColor=white" alt="Download Medilo APK"/></a>
       <br/><sub><a href="Medilo/README.md">Release notes</a> · <a href="https://amaksh.com/medilo.html">Website</a></sub>
     </td>
@@ -90,7 +91,7 @@ Older versions are on the [Releases page](https://github.com/amakshofficial/amak
 <details open>
 <summary><b>🩺 Medilo v0.2.0</b> (Dec 23, 2026)</summary>
 
-First public release: Windows app for the clinic computer and an Android app for phones on the clinic Wi-Fi. See the [Medilo notes](Medilo/README.md).
+First public release: Windows and Mac apps for the clinic computer and an Android app for phones on the clinic Wi-Fi. See the [Medilo notes](Medilo/README.md).
 
 </details>
 
