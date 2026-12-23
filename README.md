@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="AMAKSH Releases: signed Android APKs and release notes for Love Muse Pro, DocMuse and MoneyBook" width="100%"/>
+<img src="assets/banner.svg" alt="AMAKSH Releases: signed Android APKs and release notes for Love Muse Pro, DocMuse, MoneyBook and Medilo" width="100%"/>
 
 # 📱 AMAKSH Releases
 
@@ -46,6 +46,17 @@
       <br/><sub><a href="MoneyBook/README.md">Release notes</a> · <a href="https://amaksh.com/moneybook.html">Website</a></sub>
     </td>
   </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <img src="Medilo/icon.png" alt="Medilo icon" width="88"/>
+      <h3>🩺 Medilo</h3>
+      <sub><code>v0.2.0</code> · Windows + Android · Dec 23, 2026</sub>
+      <p>Clinic OPD, waiting-room token TV, prescriptions and pathology lab reports. Works offline on the clinic computer; phones join over Wi-Fi.</p>
+      <a href="https://github.com/amakshofficial/amaksh-releases/releases/download/medilo-v0.2.0/Medilo-v0.2.0-windows-x64.exe"><img src="https://img.shields.io/badge/Download-Windows-4f46e5?style=for-the-badge&logo=windows&logoColor=white" alt="Download Medilo for Windows"/></a>
+      <a href="https://github.com/amakshofficial/amaksh-releases/releases/download/medilo-v0.2.0/Medilo-v0.2.0-android.apk"><img src="https://img.shields.io/badge/Download_APK-v0.2.0-0d9488?style=for-the-badge&logo=android&logoColor=white" alt="Download Medilo APK"/></a>
+      <br/><sub><a href="Medilo/README.md">Release notes</a> · <a href="https://amaksh.com/medilo.html">Website</a></sub>
+    </td>
+  </tr>
 </table>
 
 Older versions are on the [Releases page](https://github.com/amakshofficial/amaksh-releases/releases).
@@ -66,7 +77,7 @@ Older versions are on the [Releases page](https://github.com/amakshofficial/amak
 
 | Check | Details |
 | :--- | :--- |
-| **Signed releases** | Every APK is signed with the AMAKSH release key. Android refuses to update an app from an APK signed by anyone else. |
+| **Signed releases** | Every APK is signed with its app's AMAKSH release key. Android refuses to update an app from an APK signed by anyone else. |
 | **One official source** | Download only from this repo's [Releases](https://github.com/amakshofficial/amaksh-releases/releases) or [amaksh.com](https://amaksh.com). We can't vouch for copies hosted anywhere else. |
 | **No ads** | None of the apps show ads. |
 | **Privacy policies** | [Love Muse](https://amaksh.com/lovemuse-privacy.html) · [DocMuse](https://amaksh.com/docmuse-privacy.html) · [Website](https://amaksh.com/privacy.html) |
@@ -77,6 +88,13 @@ Older versions are on the [Releases page](https://github.com/amakshofficial/amak
 ## 🆕 What's new
 
 <details open>
+<summary><b>🩺 Medilo v0.2.0</b> (Dec 23, 2026)</summary>
+
+First public release: Windows app for the clinic computer and an Android app for phones on the clinic Wi-Fi. See the [Medilo notes](Medilo/README.md).
+
+</details>
+
+<details>
 <summary><b>🎧 Love Muse Pro v1.1.2</b> (Dec 15, 2026)</summary>
 
 - Sleep timer: pause playback after 5 to 90 minutes
